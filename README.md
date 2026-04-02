@@ -1,6 +1,6 @@
 # Replication Materials: One Threshold Doesn't Fit All
 
-**Meursault, Vitaly, Daniel Moulton, Larry Santucci, and Nathan Schor (2024).** "One Threshold Doesn't Fit All: Tailoring Machine Learning Predictions of Consumer Default for Lower-Income Areas." *Journal of Policy Analysis and Management* 44(1): 249–276.
+**Meursault, Vitaly, Daniel Moulton, Larry Santucci, and Nathan Schor (2024).** "One Threshold Doesn't Fit All: Tailoring Machine Learning Predictions of Consumer Default for Lower-Income Areas." *Journal of Policy Analysis and Management* 44(1): 792-815.
 
 ---
 
@@ -48,7 +48,7 @@ See the Dataverse package for specific version requirements.
   journal={Journal of Policy Analysis and Management},
   volume={44},
   number={1},
-  pages={249--276},
+  pages={792--815},
   year={2024},
   doi={10.1002/pam.22662}
 }
